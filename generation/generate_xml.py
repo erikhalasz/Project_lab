@@ -112,7 +112,7 @@ class RouteXMLGenerator:
             "accel": "2.6",
             "decel": "4.5",
             "length": "5.0",
-            "maxSpeed": "38.0",
+            "maxSpeed": "40.0",
             "sigma": "0.5",
             "lcStrategic": "1.0",
             "lcCooperative": "1.0",

@@ -1,0 +1,22 @@
+<additional>
+    <inductionLoop id="det_hw_before_0" lane="main_0_0" pos="292.79" freq="60" file="../Output/detectors.xml"/>
+    <inductionLoop id="det_hw_before_1" lane="main_0_1" pos="292.79" freq="60" file="../Output/detectors.xml"/>
+
+    <inductionLoop id="det_merge_0" lane="main_1a_0" pos="0.00" freq="60" file="../Output/detectors.xml"/>
+    <inductionLoop id="det_merge_1" lane="main_1a_1" pos="0.00" freq="60" file="../Output/detectors.xml"/>
+    <inductionLoop id="det_merge_2" lane="main_1a_2" pos="0.00" freq="60" file="../Output/detectors.xml"/>
+
+    <inductionLoop id="det_hw_after_0" lane="main_1a_0" pos="200.00" freq="60" file="../Output/detectors.xml"/>
+    <inductionLoop id="det_hw_after_1" lane="main_1a_1" pos="200.00" freq="60" file="../Output/detectors.xml"/>
+    <inductionLoop id="det_hw_after_2" lane="main_1a_2" pos="200.00" freq="60" file="../Output/detectors.xml"/>
+
+    <inductionLoop id="det_downstream_1_0" lane="main_1b_0" pos="0.00" freq="60" file="../Output/detectors.xml"/>
+    <inductionLoop id="det_downstream_1_1" lane="main_1b_1" pos="0.00" freq="60" file="../Output/detectors.xml"/>
+
+    <inductionLoop id="det_downstream_2_0" lane="main_1b_0" pos="200.00" freq="60" file="../Output/detectors.xml"/>
+    <inductionLoop id="det_downstream_2_1" lane="main_1b_1" pos="200.00" freq="60" file="../Output/detectors.xml"/>
+
+    <inductionLoop id="det_ramp_upstream" lane="ramp_0_0" pos="0.00" freq="60" file="../Output/detectors.xml"/>
+</additional>
+
+
