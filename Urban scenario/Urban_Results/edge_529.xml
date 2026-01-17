@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:53:46.713048+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_529.xml"/>
+        <edgedata-output value="Urban_Results/edge_529.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="151647"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4435.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="78314.67" traveltime="26.66" overlapTraveltime="27.17" density="88.63" overlapDensity="90.42" laneDensity="29.54" occupancy="14.85" waitingTime="9577.00" timeLoss="35716.21" speed="7.37" speedRelative="0.53" departed="2957" arrived="0" entered="0" left="2957" laneChangedFrom="135" laneChangedTo="135" flow="2337.67"/>
+        <edge id="main_out" sampledSeconds="221657.46" traveltime="70.15" overlapTraveltime="70.54" density="62.57" overlapDensity="62.84" laneDensity="20.86" occupancy="10.33" waitingTime="4.00" timeLoss="36305.93" speed="11.34" speedRelative="0.82" departed="0" arrived="3146" entered="3163" left="17" laneChangedFrom="897" laneChangedTo="897" flow="2553.68"/>
+        <edge id="side_in" sampledSeconds="8786.03" traveltime="47.44" overlapTraveltime="48.90" density="19.46" overlapDensity="20.11" laneDensity="19.46" occupancy="9.89" waitingTime="5323.23" timeLoss="7347.68" speed="2.12" speedRelative="0.15" departed="189" arrived="0" entered="0" left="189" laneChangedFrom="0" laneChangedTo="0" flow="145.47"/>
+    </interval>
+</meandata>

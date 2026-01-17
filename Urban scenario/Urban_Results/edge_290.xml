@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:51:57.433343+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_290.xml"/>
+        <edgedata-output value="Urban_Results/edge_290.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="54910"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4080.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="51522.56" traveltime="24.58" overlapTraveltime="25.11" density="63.24" overlapDensity="64.66" laneDensity="21.08" occupancy="10.58" waitingTime="5075.00" timeLoss="20964.28" speed="7.97" speedRelative="0.57" departed="2105" arrived="0" entered="0" left="2105" laneChangedFrom="229" laneChangedTo="229" flow="1808.94"/>
+        <edge id="main_out" sampledSeconds="155081.51" traveltime="69.30" overlapTraveltime="69.70" density="47.59" overlapDensity="47.79" laneDensity="15.86" occupancy="7.83" waitingTime="0.00" timeLoss="22845.49" speed="11.48" speedRelative="0.83" departed="0" arrived="2228" entered="2234" left="6" laneChangedFrom="720" laneChangedTo="720" flow="1965.88"/>
+        <edge id="side_in" sampledSeconds="4585.08" traveltime="37.38" overlapTraveltime="39.21" density="10.85" overlapDensity="11.41" laneDensity="10.85" occupancy="5.55" waitingTime="2519.96" timeLoss="3651.16" speed="2.64" speedRelative="0.19" departed="123" arrived="0" entered="0" left="123" laneChangedFrom="0" laneChangedTo="0" flow="102.91"/>
+    </interval>
+</meandata>

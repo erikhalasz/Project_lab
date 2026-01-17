@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:52:33.483573+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_369.xml"/>
+        <edgedata-output value="Urban_Results/edge_369.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="43714"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4172.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="68627.88" traveltime="24.55" overlapTraveltime="25.07" density="82.44" overlapDensity="84.23" laneDensity="27.48" occupancy="13.81" waitingTime="5773.00" timeLoss="28051.52" speed="7.99" speedRelative="0.58" departed="2809" arrived="0" entered="0" left="2809" laneChangedFrom="147" laneChangedTo="147" flow="2360.67"/>
+        <edge id="main_out" sampledSeconds="206087.05" traveltime="71.07" overlapTraveltime="71.47" density="61.85" overlapDensity="62.11" laneDensity="20.62" occupancy="10.21" waitingTime="2543.00" timeLoss="35354.40" speed="11.20" speedRelative="0.81" departed="0" arrived="2888" entered="2935" left="47" laneChangedFrom="860" laneChangedTo="860" flow="2491.53"/>
+        <edge id="side_in" sampledSeconds="2968.97" traveltime="37.62" overlapTraveltime="39.53" density="6.86" overlapDensity="7.22" laneDensity="6.86" occupancy="3.51" waitingTime="1753.72" timeLoss="2366.62" speed="2.62" speedRelative="0.19" departed="79" arrived="0" entered="0" left="79" laneChangedFrom="0" laneChangedTo="0" flow="64.64"/>
+    </interval>
+</meandata>

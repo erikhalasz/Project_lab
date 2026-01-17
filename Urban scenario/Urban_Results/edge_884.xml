@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:56:26.968993+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_884.xml"/>
+        <edgedata-output value="Urban_Results/edge_884.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="908184"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4109.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="46685.01" traveltime="24.39" overlapTraveltime="24.93" density="56.85" overlapDensity="58.18" laneDensity="18.95" occupancy="9.50" waitingTime="4971.00" timeLoss="18795.54" speed="8.03" speedRelative="0.58" departed="1921" arrived="0" entered="0" left="1921" laneChangedFrom="239" laneChangedTo="239" flow="1639.18"/>
+        <edge id="main_out" sampledSeconds="144504.19" traveltime="68.97" overlapTraveltime="69.36" density="44.02" overlapDensity="44.22" laneDensity="14.67" occupancy="7.24" waitingTime="9.00" timeLoss="20766.16" speed="11.54" speedRelative="0.83" departed="0" arrived="2086" entered="2122" left="36" laneChangedFrom="766" laneChangedTo="766" flow="1827.60"/>
+        <edge id="side_in" sampledSeconds="6619.96" traveltime="40.59" overlapTraveltime="42.20" density="15.69" overlapDensity="16.36" laneDensity="15.69" occupancy="8.00" waitingTime="3690.94" timeLoss="5369.40" speed="2.45" speedRelative="0.18" departed="165" arrived="0" entered="0" left="165" laneChangedFrom="0" laneChangedTo="0" flow="137.08"/>
+    </interval>
+</meandata>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:55:11.924316+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_723.xml"/>
+        <edgedata-output value="Urban_Results/edge_723.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="532239"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4173.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="31938.93" traveltime="24.73" overlapTraveltime="25.46" density="38.04" overlapDensity="39.19" laneDensity="12.68" occupancy="6.36" waitingTime="3785.00" timeLoss="13012.90" speed="7.87" speedRelative="0.57" departed="1287" arrived="0" entered="0" left="1287" laneChangedFrom="420" laneChangedTo="420" flow="1081.38"/>
+        <edge id="main_out" sampledSeconds="93395.96" traveltime="68.63" overlapTraveltime="69.02" density="28.02" overlapDensity="28.14" laneDensity="9.34" occupancy="4.58" waitingTime="1380.00" timeLoss="11932.08" speed="11.59" speedRelative="0.83" departed="0" arrived="1355" entered="1396" left="41" laneChangedFrom="603" laneChangedTo="603" flow="1168.87"/>
+        <edge id="side_in" sampledSeconds="1530.47" traveltime="21.93" overlapTraveltime="23.67" density="3.44" overlapDensity="3.72" laneDensity="3.44" occupancy="1.79" waitingTime="561.44" timeLoss="1013.58" speed="4.37" speedRelative="0.31" departed="68" arrived="0" entered="0" left="68" laneChangedFrom="0" laneChangedTo="0" flow="55.63"/>
+    </interval>
+</meandata>

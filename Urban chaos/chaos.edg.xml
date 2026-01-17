@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<edges>
+  <edge id="main_in_N_1" from="N_End" to="N_Bridge" priority="3" numLanes="2" speed="13.89"/>
+  <edge id="main_bridge" from="N_Bridge" to="J0" priority="3" numLanes="2" speed="13.89"/>
+  <edge id="main_out_N" from="J0" to="N_End" priority="3" numLanes="2" speed="13.89"/>
+  <edge id="main_in_S" from="S_End" to="J0" priority="3" numLanes="2" speed="13.89"/>
+  <edge id="main_out_S" from="J0" to="S_End" priority="3" numLanes="2" speed="13.89"/>
+  <edge id="grid_in_W" from="W_End" to="J0" priority="2" numLanes="1" speed="8.33"/>
+  <edge id="grid_out_W" from="J0" to="W_End" priority="2" numLanes="1" speed="8.33"/>
+  <edge id="grid_to_loop" from="J0" to="E_Entry" priority="2" numLanes="1" speed="8.33"/>
+  <edge id="loop_to_grid" from="E_Entry" to="J0" priority="2" numLanes="1" speed="8.33"/>
+  <edge id="divert_south" from="E_Entry" to="S_Diversion" priority="2" numLanes="1" speed="11.11"/>
+  <edge id="loop_1" from="E_Entry" to="L1" priority="1" numLanes="1" speed="8.33"/>
+  <edge id="loop_2" from="L1" to="L2" priority="1" numLanes="1" speed="8.33"/>
+  <edge id="loop_3" from="L2" to="L3" priority="1" numLanes="1" speed="8.33"/>
+  <edge id="loop_4" from="L3" to="L4" priority="1" numLanes="1" speed="8.33"/>
+  <edge id="loop_5" from="L4" to="L1" priority="1" numLanes="1" speed="8.33"/>
+  <edge id="loop_exit" from="L1" to="E_Entry" priority="1" numLanes="1" speed="8.33"/>
+</edges>

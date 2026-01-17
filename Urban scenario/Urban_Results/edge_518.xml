@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:53:41.405590+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_518.xml"/>
+        <edgedata-output value="Urban_Results/edge_518.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="16350"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4088.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="19103.76" traveltime="25.59" overlapTraveltime="26.62" density="22.97" overlapDensity="23.93" laneDensity="7.66" occupancy="3.83" waitingTime="2589.00" timeLoss="8078.51" speed="7.52" speedRelative="0.54" departed="736" arrived="0" entered="0" left="736" laneChangedFrom="421" laneChangedTo="421" flow="631.31"/>
+        <edge id="main_out" sampledSeconds="52771.07" traveltime="68.14" overlapTraveltime="68.53" density="16.16" overlapDensity="16.23" laneDensity="5.39" occupancy="2.60" waitingTime="3.00" timeLoss="5594.62" speed="11.68" speedRelative="0.84" departed="0" arrived="771" entered="788" left="17" laneChangedFrom="374" laneChangedTo="374" flow="678.96"/>
+        <edge id="side_in" sampledSeconds="562.89" traveltime="15.51" overlapTraveltime="16.92" density="1.28" overlapDensity="1.40" laneDensity="1.28" occupancy="0.67" waitingTime="103.23" timeLoss="296.11" speed="6.12" speedRelative="0.44" departed="35" arrived="0" entered="0" left="35" laneChangedFrom="0" laneChangedTo="0" flow="29.23"/>
+    </interval>
+</meandata>

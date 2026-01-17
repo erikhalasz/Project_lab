@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:55:33.958093+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_770.xml"/>
+        <edgedata-output value="Urban_Results/edge_770.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="51413"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4171.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="58708.38" traveltime="25.64" overlapTraveltime="26.15" density="70.59" overlapDensity="72.07" laneDensity="23.53" occupancy="11.80" waitingTime="6569.00" timeLoss="25514.73" speed="7.66" speedRelative="0.55" departed="2303" arrived="0" entered="0" left="2303" laneChangedFrom="123" laneChangedTo="123" flow="1935.91"/>
+        <edge id="main_out" sampledSeconds="172354.14" traveltime="69.51" overlapTraveltime="69.90" density="51.73" overlapDensity="51.96" laneDensity="17.24" occupancy="8.52" waitingTime="3.00" timeLoss="26750.09" speed="11.45" speedRelative="0.82" departed="0" arrived="2469" entered="2482" left="13" laneChangedFrom="777" laneChangedTo="777" flow="2131.00"/>
+        <edge id="side_in" sampledSeconds="8837.90" traveltime="54.36" overlapTraveltime="56.00" density="20.83" overlapDensity="21.51" laneDensity="20.83" occupancy="10.58" waitingTime="5553.85" timeLoss="7565.51" speed="1.85" speedRelative="0.13" departed="166" arrived="0" entered="0" left="166" laneChangedFrom="0" laneChangedTo="0" flow="135.86"/>
+    </interval>
+</meandata>

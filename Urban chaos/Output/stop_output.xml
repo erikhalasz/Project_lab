@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-17T20:32:15.573233+01:00 by Eclipse SUMO GUI v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="chaos.net.xml"/>
+        <route-files value="chaos.rou.xml"/>
+        <additional-files value="chaos.add.xml"/>
+    </input>
+
+    <output>
+        <stop-output value="Output/stop_output.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="0.5"/>
+    </time>
+
+    <processing>
+        <ignore-junction-blocker value="1"/>
+        <collision.action value="warn"/>
+    </processing>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</sumoConfiguration>
+-->
+
+<stops xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/stopinfo_file.xsd">
+    <stopinfo id="taxi_flow.0" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="64.50" ended="84.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.1" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="112.50" ended="132.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.2" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="170.00" ended="190.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.3" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="217.00" ended="237.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.4" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="255.00" ended="275.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.5" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="305.50" ended="325.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.6" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="340.50" ended="360.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.7" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="397.00" ended="417.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.8" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="436.50" ended="456.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.9" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="479.00" ended="499.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.10" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="529.00" ended="549.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.11" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="563.50" ended="583.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.12" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="626.50" ended="646.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.13" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="664.00" ended="684.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.14" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="706.50" ended="726.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.15" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="743.00" ended="763.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.16" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="788.50" ended="808.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.17" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="845.50" ended="865.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.18" type="taxi" lane="grid_to_loop_0" pos="132.38" parking="0" started="882.50" ended="902.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.19" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="957.50" ended="977.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.20" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="994.00" ended="1014.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.21" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1040.00" ended="1060.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.22" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1098.50" ended="1118.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.23" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1135.50" ended="1155.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.24" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="1176.50" ended="1196.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.25" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1215.50" ended="1235.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.26" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1263.00" ended="1283.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.27" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1303.00" ended="1323.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.28" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1345.00" ended="1365.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.29" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="1384.00" ended="1404.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.30" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1444.00" ended="1464.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.31" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1478.50" ended="1498.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.32" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="1548.00" ended="1568.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.33" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1582.50" ended="1602.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.34" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1618.00" ended="1638.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.35" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1668.00" ended="1688.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.36" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1703.00" ended="1723.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.37" type="taxi" lane="grid_to_loop_0" pos="132.38" parking="0" started="1744.50" ended="1764.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.38" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1784.00" ended="1804.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.39" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1827.00" ended="1847.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.40" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1911.00" ended="1931.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.41" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1951.00" ended="1971.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.42" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="1991.00" ended="2011.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.43" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="2035.50" ended="2055.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.44" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="2070.50" ended="2090.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.45" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2110.50" ended="2130.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.46" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2149.00" ended="2169.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.47" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2214.00" ended="2234.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.48" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2254.00" ended="2274.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.49" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2294.00" ended="2314.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.50" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="2332.00" ended="2352.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.51" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2373.00" ended="2393.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.52" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2418.00" ended="2438.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.53" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2455.50" ended="2475.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.54" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2500.00" ended="2520.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.55" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2561.00" ended="2581.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.56" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2593.50" ended="2613.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.57" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="2665.50" ended="2685.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.58" type="taxi" lane="grid_to_loop_0" pos="132.38" parking="0" started="2704.00" ended="2724.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.59" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2751.00" ended="2771.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.60" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2790.00" ended="2810.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.61" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="2830.00" ended="2850.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.62" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="2871.50" ended="2891.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.63" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2910.50" ended="2930.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.64" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2946.00" ended="2966.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.65" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="2982.50" ended="3002.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.66" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="3039.00" ended="3059.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.67" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="3131.50" ended="3151.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.68" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="3167.00" ended="3187.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.69" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="3210.00" ended="3230.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.70" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="3249.50" ended="3269.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.71" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="3285.50" ended="3305.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.72" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="3325.00" ended="3345.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.73" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="3368.50" ended="3388.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.74" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="3406.50" ended="3426.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.75" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="3485.50" ended="3505.50" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.76" type="taxi" lane="grid_to_loop_0" pos="132.40" parking="0" started="3526.00" ended="3546.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="taxi_flow.77" type="taxi" lane="grid_to_loop_0" pos="132.39" parking="0" started="3566.00" ended="3586.00" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+</stops>

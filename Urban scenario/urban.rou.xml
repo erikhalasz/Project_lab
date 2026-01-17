@@ -1,0 +1,351 @@
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" length="5.0" maxSpeed="50.0"/>
+    <vType id="bus" accel="1.2" decel="3.5" length="12.0" maxSpeed="30.0" vClass="bus"/>
+    <vType id="bicycle" length="2.0" maxSpeed="6.0" vClass="bicycle"/>
+    <vType id="taxi" accel="2.6" decel="4.5" length="5.0" maxSpeed="50.0" vClass="taxi"/>
+    
+    <flow id="main_stream" type="car" begin="0" end="3600" vehsPerHour="2175" departLane="best">
+        <route edges="main_in main_out"/>
+    </flow>
+    
+    <flow id="side_stream" type="car" begin="0" end="3600" vehsPerHour="95" departLane="best">
+        <route edges="side_in main_out"/>
+    </flow>
+    
+    <flow id="bus_stream" type="bus" begin="0" end="3600" vehsPerHour="10" departLane="1">
+        <route edges="main_in main_out"/>
+    </flow>
+    <flow id="bike_stream" type="bicycle" begin="0" end="3600" vehsPerHour="30" departLane="1">
+        <route edges="main_in main_out"/>
+    </flow>
+
+    <flow id="taxi_stream" type="taxi" begin="0" end="3600" vehsPerHour="15" departLane="1">
+        <route edges="main_in main_out"/>
+    </flow>
+    <person id="ped_9" depart="10">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_84" depart="50">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_52" depart="66">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_85" depart="171">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_78" depart="274">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_4" depart="311">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_37" depart="328">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_64" depart="362">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_91" depart="517">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_53" depart="585">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_63" depart="629">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_88" depart="662">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_60" depart="684">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_7" type="taxi" depart="751">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_6" depart="790">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_27" depart="811">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_26" depart="834">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_45" depart="843">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_74" depart="868">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_54" depart="973">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_21" depart="978">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_15" depart="1003">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_32" depart="1024">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_59" depart="1046">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_40" depart="1050">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_2" depart="1119">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_44" depart="1121">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_11" depart="1127">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_19" depart="1129">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_75" depart="1175">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_12" depart="1177">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_23" depart="1211">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_13" depart="1212">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_17" depart="1219">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_33" depart="1252">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_28" depart="1275">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_47" depart="1296">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_25" depart="1325">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_10" type="taxi" depart="1401">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_8" depart="1403">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_69" depart="1427">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_2" type="taxi" depart="1432">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_29" depart="1490">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_38" depart="1525">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_76" depart="1534">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_61" depart="1556">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_57" depart="1567">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_8" type="taxi" depart="1600">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_68" depart="1635">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_50" depart="1689">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_73" depart="1718">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_49" depart="1798">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_71" depart="1808">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_62" depart="1814">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_5" depart="1866">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_70" depart="1875">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_1" depart="1880">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_31" depart="1925">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_22" depart="1940">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_46" depart="2017">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_16" depart="2037">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_41" depart="2103">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_66" depart="2143">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_56" depart="2307">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_92" depart="2407">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_80" depart="2421">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_35" depart="2473">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_9" type="taxi" depart="2478">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_20" depart="2482">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_82" depart="2518">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_4" type="taxi" depart="2537">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_87" depart="2567">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_10" depart="2587">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_58" depart="2605">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_86" depart="2614">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_93" depart="2619">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_34" depart="2622">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_0" depart="2644">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_0" type="taxi" depart="2688">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_24" depart="2728">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_36" depart="2736">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_48" depart="2750">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_3" depart="2924">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_81" depart="2948">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_72" depart="2969">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_77" depart="2999">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_6" type="taxi" depart="2999">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_67" depart="3003">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_51" depart="3073">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_1" type="taxi" depart="3075">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_30" depart="3109">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_89" depart="3126">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_42" depart="3132">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_79" depart="3205">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_43" depart="3211">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_3" type="taxi" depart="3287">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_55" depart="3316">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_14" depart="3367">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <vehicle id="parking_car_5" type="taxi" depart="3384">
+        <route edges="main_in main_out"/>
+        <stop parkingArea="parking_main" duration="600"/>
+    </vehicle>
+    <person id="ped_39" depart="3409">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_90" depart="3461">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_65" depart="3462">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_83" depart="3524">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_7" depart="3526">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+    <person id="ped_18" depart="3562">
+        <walk from="side_in" to="main_out" arrivalPos="50"/>
+    </person>
+</routes>

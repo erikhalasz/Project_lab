@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <busStop id="bus_stop_main" lane="main_out_S_0" startPos="20" endPos="40"/>
+    <inductionLoop id="det_main_N_in" lane="main_bridge_0" pos="-50" freq="60" file="Output/detectors.xml"/>
+    <inductionLoop id="det_main_S_in" lane="main_in_S_0" pos="-50" freq="60" file="Output/detectors.xml"/>
+    <inductionLoop id="det_grid_W_in" lane="grid_in_W_0" pos="-50" freq="60" file="Output/detectors.xml"/>
+    <inductionLoop id="det_loop_exit" lane="loop_to_grid_0" pos="-20" freq="60" file="Output/detectors.xml"/>
+    <inductionLoop id="det_loop_circle" lane="loop_2_0" pos="50" freq="60" file="Output/detectors.xml"/>
+    <inductionLoop id="det_loop_entry" lane="grid_to_loop_0" pos="-10" freq="60" file="Output/detectors.xml"/>
+    <inductionLoop id="det_out_N" lane="main_out_N_0" pos="10" freq="60" file="Output/detectors.xml"/>
+    <inductionLoop id="det_out_S" lane="main_out_S_0" pos="-10" freq="60" file="Output/detectors.xml"/>
+</additional>

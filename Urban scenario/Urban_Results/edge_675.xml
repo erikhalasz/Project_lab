@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:54:51.388218+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_675.xml"/>
+        <edgedata-output value="Urban_Results/edge_675.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="966653"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4134.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="30515.62" traveltime="26.36" overlapTraveltime="27.17" density="36.64" overlapDensity="37.80" laneDensity="12.21" occupancy="6.13" waitingTime="4565.00" timeLoss="13519.69" speed="7.37" speedRelative="0.53" departed="1152" arrived="0" entered="0" left="1152" laneChangedFrom="437" laneChangedTo="437" flow="977.09"/>
+        <edge id="main_out" sampledSeconds="90717.54" traveltime="68.53" overlapTraveltime="68.92" density="27.47" overlapDensity="27.59" laneDensity="9.16" occupancy="4.48" waitingTime="1108.00" timeLoss="11478.23" speed="11.61" speedRelative="0.84" departed="0" arrived="1318" entered="1365" left="47" laneChangedFrom="590" laneChangedTo="590" flow="1147.60"/>
+        <edge id="side_in" sampledSeconds="3591.55" traveltime="21.02" overlapTraveltime="22.76" density="8.13" overlapDensity="8.82" laneDensity="8.13" occupancy="4.23" waitingTime="1098.08" timeLoss="2331.77" speed="4.55" speedRelative="0.33" departed="166" arrived="0" entered="0" left="166" laneChangedFrom="0" laneChangedTo="0" flow="137.07"/>
+    </interval>
+</meandata>

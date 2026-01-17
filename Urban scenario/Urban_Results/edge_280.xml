@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:51:52.300023+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_280.xml"/>
+        <edgedata-output value="Urban_Results/edge_280.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="480872"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="3995.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="26709.06" traveltime="27.58" overlapTraveltime="28.51" density="33.09" overlapDensity="34.23" laneDensity="11.03" occupancy="5.53" waitingTime="4661.00" timeLoss="12461.37" speed="7.02" speedRelative="0.51" departed="961" arrived="0" entered="0" left="961" laneChangedFrom="444" laneChangedTo="444" flow="843.46"/>
+        <edge id="main_out" sampledSeconds="79409.95" traveltime="68.21" overlapTraveltime="68.60" density="24.88" overlapDensity="24.99" laneDensity="8.29" occupancy="4.04" waitingTime="150.00" timeLoss="9582.65" speed="11.66" speedRelative="0.84" departed="0" arrived="1159" entered="1203" left="44" laneChangedFrom="591" laneChangedTo="591" flow="1044.32"/>
+        <edge id="side_in" sampledSeconds="3786.74" traveltime="18.25" overlapTraveltime="20.12" density="8.71" overlapDensity="9.62" laneDensity="8.71" occupancy="4.56" waitingTime="831.51" timeLoss="2282.26" speed="5.15" speedRelative="0.37" departed="198" arrived="0" entered="0" left="198" laneChangedFrom="0" laneChangedTo="0" flow="169.18"/>
+    </interval>
+</meandata>

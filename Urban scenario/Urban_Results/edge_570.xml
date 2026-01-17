@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:54:03.867538+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_570.xml"/>
+        <edgedata-output value="Urban_Results/edge_570.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="929401"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4106.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="59365.43" traveltime="32.09" overlapTraveltime="32.62" density="72.76" overlapDensity="74.03" laneDensity="24.25" occupancy="12.13" waitingTime="15954.00" timeLoss="32301.58" speed="6.14" speedRelative="0.44" departed="1867" arrived="0" entered="0" left="1867" laneChangedFrom="212" laneChangedTo="212" flow="1594.27"/>
+        <edge id="main_out" sampledSeconds="147794.91" traveltime="69.61" overlapTraveltime="70.00" density="45.06" overlapDensity="45.26" laneDensity="15.02" occupancy="7.41" waitingTime="1505.00" timeLoss="22748.84" speed="11.43" speedRelative="0.82" departed="0" arrived="2114" entered="2157" left="43" laneChangedFrom="722" laneChangedTo="722" flow="1853.36"/>
+        <edge id="side_in" sampledSeconds="29257.80" traveltime="122.87" overlapTraveltime="124.59" density="71.15" overlapDensity="72.34" laneDensity="71.15" occupancy="35.89" waitingTime="19229.75" timeLoss="27389.93" speed="0.83" speedRelative="0.06" departed="247" arrived="0" entered="0" left="247" laneChangedFrom="0" laneChangedTo="0" flow="205.35"/>
+    </interval>
+</meandata>

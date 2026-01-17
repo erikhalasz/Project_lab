@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:55:28.312234+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_758.xml"/>
+        <edgedata-output value="Urban_Results/edge_758.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="772335"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4129.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="31811.25" traveltime="25.49" overlapTraveltime="26.23" density="38.30" overlapDensity="39.45" laneDensity="12.77" occupancy="6.39" waitingTime="4315.00" timeLoss="13545.15" speed="7.63" speedRelative="0.55" departed="1244" arrived="0" entered="0" left="1244" laneChangedFrom="416" laneChangedTo="416" flow="1056.39"/>
+        <edge id="main_out" sampledSeconds="95140.92" traveltime="67.36" overlapTraveltime="67.74" density="28.84" overlapDensity="28.97" laneDensity="9.61" occupancy="4.71" waitingTime="3.00" timeLoss="10903.07" speed="11.81" speedRelative="0.85" departed="0" arrived="1406" entered="1441" left="35" laneChangedFrom="673" laneChangedTo="673" flow="1225.86"/>
+        <edge id="side_in" sampledSeconds="3413.43" traveltime="20.79" overlapTraveltime="22.16" density="7.85" overlapDensity="8.39" laneDensity="7.85" occupancy="4.07" waitingTime="1136.17" timeLoss="2172.42" speed="4.67" speedRelative="0.34" departed="162" arrived="0" entered="0" left="162" laneChangedFrom="0" laneChangedTo="0" flow="133.93"/>
+    </interval>
+</meandata>

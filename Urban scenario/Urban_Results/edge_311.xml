@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:52:07.128618+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_311.xml"/>
+        <edgedata-output value="Urban_Results/edge_311.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="805326"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4124.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="70618.45" traveltime="33.02" overlapTraveltime="33.54" density="86.24" overlapDensity="87.68" laneDensity="28.75" occupancy="14.40" waitingTime="18226.00" timeLoss="39345.63" speed="5.97" speedRelative="0.43" departed="2160" arrived="0" entered="0" left="2160" laneChangedFrom="152" laneChangedTo="152" flow="1836.40"/>
+        <edge id="main_out" sampledSeconds="170507.60" traveltime="70.27" overlapTraveltime="70.67" density="51.76" overlapDensity="51.99" laneDensity="17.25" occupancy="8.53" waitingTime="30.00" timeLoss="27666.93" speed="11.32" speedRelative="0.82" departed="0" arrived="2416" entered="2456" left="40" laneChangedFrom="761" laneChangedTo="761" flow="2109.01"/>
+        <edge id="side_in" sampledSeconds="14776.60" traveltime="59.06" overlapTraveltime="60.71" density="35.30" overlapDensity="36.38" laneDensity="35.30" occupancy="17.94" waitingTime="8966.13" timeLoss="12828.72" speed="1.70" speedRelative="0.12" departed="256" arrived="0" entered="0" left="256" laneChangedFrom="0" laneChangedTo="0" flow="211.90"/>
+    </interval>
+</meandata>

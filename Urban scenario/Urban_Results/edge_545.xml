@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-09T11:53:53.223451+01:00 by Eclipse SUMO sumo v1_25_0+0769-4eb7464a928
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="urban.net.xml"/>
+        <route-files value="urban.rou.xml"/>
+        <additional-files value="urban.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="Urban_Results/summary_545.xml"/>
+        <edgedata-output value="Urban_Results/edge_545.xml"/>
+    </output>
+
+    <random_number>
+        <seed value="873268"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<meandata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/meandata_file.xsd">
+    <interval begin="0.00" end="4165.00" id="DEFAULT_EDGEDATA">
+        <edge id="main_in" sampledSeconds="28980.47" traveltime="26.06" overlapTraveltime="26.88" density="34.51" overlapDensity="35.63" laneDensity="11.50" occupancy="5.77" waitingTime="4263.00" timeLoss="12609.59" speed="7.45" speedRelative="0.54" departed="1106" arrived="0" entered="0" left="1106" laneChangedFrom="432" laneChangedTo="432" flow="931.09"/>
+        <edge id="main_out" sampledSeconds="86554.20" traveltime="69.55" overlapTraveltime="69.94" density="26.01" overlapDensity="26.13" laneDensity="8.67" occupancy="4.24" waitingTime="1459.00" timeLoss="11749.69" speed="11.44" speedRelative="0.82" departed="0" arrived="1239" entered="1281" left="42" laneChangedFrom="596" laneChangedTo="596" flow="1070.80"/>
+        <edge id="side_in" sampledSeconds="2782.32" traveltime="20.11" overlapTraveltime="22.00" density="6.18" overlapDensity="6.78" laneDensity="6.18" occupancy="3.22" waitingTime="699.26" timeLoss="1766.93" speed="4.70" speedRelative="0.34" departed="133" arrived="0" entered="0" left="133" laneChangedFrom="0" laneChangedTo="0" flow="109.01"/>
+    </interval>
+</meandata>

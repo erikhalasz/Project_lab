@@ -1,0 +1,11 @@
+<additional>
+    <inductionLoop id="det_side" lane="side_in_0" pos="-10" freq="30" file="urban_detectors.xml"/>
+    
+    <inductionLoop id="det_main_minus200" lane="main_in_2" pos="5" freq="30" file="urban_detectors.xml"/>
+    <inductionLoop id="det_main_plus200" lane="main_out_2" pos="200" freq="30" file="urban_detectors.xml"/>
+    <inductionLoop id="det_main_plus400" lane="main_out_2" pos="400" freq="30" file="urban_detectors.xml"/>
+    <inductionLoop id="det_main_plus600" lane="main_out_2" pos="600" freq="30" file="urban_detectors.xml"/>
+
+    <parkingArea id="parking_main" lane="main_out_1" startPos="50" endPos="150" roadsideCapacity="10" width="3.0" length="6.0">
+    </parkingArea>
+</additional>

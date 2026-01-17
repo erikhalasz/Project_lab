@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <node id="J0" x="0.0" y="0.0" type="traffic_light"/>
+    <node id="N_End" x="0.0" y="500.0" type="priority"/>
+    <node id="N_Bridge" x="0.0" y="200.0" type="priority"/>
+    <node id="S_End" x="0.0" y="-500.0" type="priority"/>
+    <node id="W_End" x="-300.0" y="0.0" type="priority"/>
+    <node id="E_Entry" x="150.0" y="0.0" type="priority"/> 
+    <node id="S_Diversion" x="150.0" y="-300.0" type="priority"/>
+    <node id="L1" x="200.0" y="0.0" type="priority"/>
+    <node id="L2" x="200.0" y="100.0" type="priority"/>
+    <node id="L3" x="300.0" y="100.0" type="priority"/>
+    <node id="L4" x="300.0" y="0.0" type="priority"/>
+</nodes>
