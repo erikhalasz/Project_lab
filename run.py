@@ -37,7 +37,7 @@ def generate_new_edges(highway_speed, ramp_speed, edges_file="ramp/ramp.edg.xml"
 
 def main():
     # === SIMULATION CONFIGURATION ===
-    TOTAL_ITERATIONS = 3000  # How many unique scenarios to generate
+    TOTAL_ITERATIONS = 500  # How many unique scenarios to generate
 
     print(f"Starting Random Sampling Simulation: {TOTAL_ITERATIONS} iterations")
     print("Each iteration will have unique, continuous parameters and a random seed.\n")
